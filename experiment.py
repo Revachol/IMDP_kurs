@@ -93,7 +93,7 @@ def main():
                     for n in (30, N):
                         pairs.append(dict(peak=peak, m=m, contrast='EDF-'+other,
                                           metric=metric, n=n, **interval(dif[:n])))
-        print('Рассчитан пик', peak, flush=True)
+        print('Пик интенсивности, заданий/с', peak, flush=True)
     save('runs.csv', full)
     save('summary.csv', summary)
     save('pilot.csv', pilot)
